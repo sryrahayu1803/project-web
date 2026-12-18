@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f8f7" />
+    <meta name="description" content="Dashboard pengelolaan data pasien sryrahayu." />
+    <title>sryrahayu — Dashboard Klinik</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navigasi utama">
+        <a class="brand" href="#beranda" aria-label="sryrahayu beranda">
+          <span class="brand-mark" aria-hidden="true">s</span>
+          <span class="brand-copy"><strong>sryrahayu</strong><small>RUANG SEHAT</small></span>
+        </a>
+        <p class="nav-caption">MENU</p>
+        <nav id="primary-nav" class="primary-nav"></nav>
+        <div class="sidebar-note">
+          <span class="note-icon" aria-hidden="true">✦</span>
+          <p><strong>Rawat dengan sepenuh hati</strong><br />Setiap langkah kecil berarti bagi kesehatan.</p>
+        </div>
+        <div class="profile-chip">
+          <span class="avatar">SR</span>
+          <span><strong>sryrahayu</strong><small>Administrator</small></span>
+          <span class="profile-dot" aria-label="Aktif"></span>
+        </div>
+      </aside>
+
+      <div class="workspace">
+        <header class="topbar">
+          <div class="breadcrumbs"><span>Ruang Sehat</span><span class="crumb-separator">/</span><strong id="current-section">Beranda</strong></div>
+          <div class="topbar-right"><span class="today-label" id="today-label"></span><span class="top-avatar">SR</span></div>
+        </header>
+        <main id="app-view" class="main-content" tabindex="-1"></main>
+        <footer class="footer"><span>© <span id="year"></span> sryrahayu</span><span>Peduli, sehat, dan bertumbuh bersama.</span></footer>
+      </div>
+    </div>
+
+    <dialog id="patient-dialog" class="patient-dialog" aria-labelledby="dialog-title">
+      <form id="patient-form" class="patient-form" novalidate></form>
+    </dialog>
+    <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>
